@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binlicht</title>
+    <!-- Modern Sans-Serif Font per Apple Aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation System -->
+    <header id="main-header">
+        <div class="header-content">
+            <!-- Brand is now clickable and routes to index -->
+            <a href="/" class="brand">
+                <img src="assets/logos/logo-white.png" alt="Binlicht" class="logo-img white-logo">
+                <img src="assets/logos/logo-dark.png" alt="Binlicht" class="logo-img dark-logo">
+            </a>
+
+            <div class="mobile-menu-wrapper" id="mobile-menu">
+                <nav class="nav-links">
+                    <a href="/" data-i18n="home">HOME</a>
+                    <a href="produkte.html" data-i18n="products">PRODUKTE</a>
+                    <a href="kontakt.html" data-i18n="contact">KONTAKT</a>
+                </nav>
+                <div class="menu-bottom-actions">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                        <svg class="icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                        <svg class="icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                    </button>
+                    <div class="lang-selector">
+                        <button id="lang-toggle" class="icon-btn" aria-label="Select Language">
+                            <img src="https://flagcdn.com/w40/de.png" alt="Language" id="current-lang-flag">
+                        </button>
+                        <div class="lang-popup glass" id="lang-popup">
+                            <button class="lang-option" data-lang="de">
+                                <img src="https://flagcdn.com/w40/de.png" alt="Germany Flag"> Deutsch
+                            </button>
+                            <button class="lang-option" data-lang="en">
+                                <img src="https://flagcdn.com/w40/gb.png" alt="UK Flag"> English
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" id="search-input" data-i18n-placeholder="search_placeholder"
+                        placeholder="Produkt suchen">
+                </div>
+
+                <button id="mobile-menu-btn" class="icon-btn hamburger-btn" aria-label="Menu">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section & Interactive Slider -->
+        <section class="hero">
+            <div class="slider-container" id="hero-slider">
+
+                <!-- Minimalist Navigation Arrows -->
+                <button class="slider-arrow prev" aria-label="Previous Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="slider-arrow next" aria-label="Next Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+
+                <!-- Slide 1: Products -->
+                <div class="slide active">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1600&q=80"
+                            alt="Beautiful Lightbulbs">
+                    </div>
+                    <div class="overlay">
+                        <h2 data-i18n="slide1_text">PRODUKTE</h2>
+                        <a href="produkte.html" class="btn" data-i18n="slide1_btn">Ansehen</a>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Contact -->
+                <div class="slide">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=1600&q=80"
+                            alt="Customer Support Phone">
+                    </div>
+                    <div class="overlay">
+                        <h2 data-i18n="slide2_text">KONTAKT</h2>
+                        <a href="kontakt.html" class="btn" data-i18n="slide2_btn">Kontaktieren</a>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Shop External -->
+                <div class="slide">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=1600&q=80"
+                            alt="Shop Interior">
+                    </div>
+                    <div class="overlay">
+                        <h2 data-i18n="slide3_text">SHOP</h2>
+                        <a href="https://www.kleinanzeigen.de/pro/BINLICHT" target="_blank" rel="noopener noreferrer"
+                            class="btn" data-i18n="slide3_btn">Besuchen</a>
+                    </div>
+                </div>
+
+                <!-- Slider Pagination -->
+                <div class="slider-nav">
+                    <div class="dot active" data-index="0"></div>
+                    <div class="dot" data-index="1"></div>
+                    <div class="dot" data-index="2"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
